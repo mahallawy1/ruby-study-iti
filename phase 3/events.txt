@@ -1,0 +1,4 @@
+work - hi there - 3
+study - i want to study anything - 5
+exercise - running - 10
+meal - have lunch - 15
